@@ -6,7 +6,7 @@ import {
   Download, Layers3, Mail, Menu, Send, X
 } from 'lucide-react';
 import Background from './components/Background';
-import TextPressure from './components/Text';
+import TextPressure from './components/TextPressure';
 import ScrollFloat from './components/ScrollFloat';
 import './App.css';
 
