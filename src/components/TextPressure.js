@@ -159,36 +159,37 @@ const TextPressure = ({
   }, [width, weight, italic, alpha]);
 
   const styleElement = useMemo(() => {
-    return (
-      <style>{`
-        @import url('${fontUrl}');
+  return (
+    <style>{`
+      @import url('${fontUrl}');
 
-        .flex {
-          display: flex;
-          justify-content: space-between;
-        }
+      .flex {
+        display: flex;
+        justify-content: space-between;
+      }
 
-        .stroke span {
-          position: relative;
-          color: ${textColor};
-        }
-        .stroke span::after {
-          content: attr(data-char);
-          position: absolute;
-          left: 0;
-          top: 0;
-          color: transparent;
-          z-index: -1;
-          -webkit-text-stroke-width: 3px;
-          -webkit-text-stroke-color: ${strokeColor};
-        }
+      .stroke span {
+        position: relative;
+        color: ${textColor};
+      }
 
-        .text-pressure-title {
-          color: ${textColor};
-        }
-      `}</style>
-    );
-  }, [fontFamily, fontUrl, textColor, strokeColor]);
+      .stroke span::after {
+        content: attr(data-char);
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: transparent;
+        z-index: -1;
+        -webkit-text-stroke-width: 3px;
+        -webkit-text-stroke-color: ${strokeColor};
+      }
+
+      .text-pressure-title {
+        color: ${textColor};
+      }
+    `}</style>
+  );
+}, [fontUrl, textColor, strokeColor]);
 
   const dynamicClassName = [className, flex ? 'flex' : '', stroke ? 'stroke' : ''].filter(Boolean).join(' ');
 
