@@ -1,70 +1,186 @@
-# Getting Started with Create React App
+# 👋 Hi, I'm Vaibhav Patil
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Data+Engineering+Enthusiast;AI+%26+Machine+Learning+Learner;Problem+Solver;Open+Source+Contributor" alt="Typing SVG" />
+</p>
 
-## Available Scripts
+<p align="center">
+  <a href="https://github.com/vaibhav708378">
+    <img src="https://img.shields.io/github/followers/vaibhav708378?label=Followers&style=for-the-badge" />
+  </a>
+  <a href="https://github.com/vaibhav708378?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-View-blue?style=for-the-badge" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=vaibhav708378&style=for-the-badge&color=blue" />
+</p>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+# 💫 About Me
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🚀 Passionate Full Stack Developer from India.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+💻 I enjoy building modern web applications, AI-powered projects, and scalable software solutions.
 
-### `npm test`
+🌱 Currently learning
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- React.js
+- Next.js
+- Node.js
+- Data Engineering
+- Machine Learning
+- Cloud Technologies
 
-### `npm run build`
+🎯 Goal
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Become a Software Engineer at a top product-based company while contributing to open source.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# 🚀 Tech Stack
 
-### `npm run eject`
+### Languages
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Frontend
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Backend
 
-## Learn More
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Database
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
 
-### Code Splitting
+### Tools
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Git • GitHub • VS Code • Postman • Figma • Firebase
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# 📂 Featured Projects
 
-### Making a Progressive Web App
+## 🤖 Jarvis AI Assistant
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+An intelligent desktop assistant built with Python capable of voice interaction, automation, web search, and system control.
 
-### Advanced Configuration
+**Tech Used**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Python
+- Speech Recognition
+- pyttsx3
+- OpenAI APIs
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🎮 Doom Wolfenstein
 
-### `npm run build` fails to minify
+A Python-based recreation inspired by the classic Doom and Wolfenstein games using ray casting techniques.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Features**
+
+- Ray Casting Engine
+- Texture Rendering
+- Player Movement
+- Enemy AI
+
+---
+
+## 🏦 Bank Management System
+
+A banking application developed using Java for managing customer accounts, deposits, withdrawals, and transactions.
+
+**Features**
+
+- Account Management
+- Deposit & Withdraw
+- Transaction History
+- Database Integration
+
+---
+
+## 📊 E-Commerce Data Analysis
+
+Data analysis project focused on extracting business insights from e-commerce datasets.
+
+**Tech**
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- SQL
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vaibhav708378&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=vaibhav708378&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhav708378&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=vaibhav708378&theme=algolia&margin-w=15"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhav708378&theme=react-dark"/>
+
+</p>
+
+---
+
+# 🌐 Connect with Me
+
+- 💼 Portfolio: https://vaibhavpatil70.vercel.app/
+- 🐙 GitHub: https://github.com/vaibhav708378
+- 💼 LinkedIn: *(Add your LinkedIn URL here)*
+- 📧 Email: *(Add your Email here)*
+
+---
+
+# 💡 Quote
+
+> "Code. Learn. Build. Repeat."
+
+---
+
+<p align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+If you like my work, don't forget to ⭐ my repositories.
+
+</p>
