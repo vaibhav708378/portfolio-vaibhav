@@ -103,7 +103,7 @@ function App() {
 
       <section id="skills" className="section section-shell">
         <div className="section-index">( 02 — TOOLKIT )</div>
-        <ScrollFloat containerClassName="section-title reveal">TECHNICAL ARSENAL</ScrollFloat>
+        <ScrollFloat containerClassName="section-title reveal">TECH STACK</ScrollFloat>
         <div className="skills-grid reveal">{skills.map(([title, items, Icon], index) => <article className="skill-card" key={title}><div className="card-top"><span>0{index + 1}</span><Icon /></div><h3>{title}</h3><div className="tags">{items.map((item) => <span key={item}>{item}</span>)}</div></article>)}</div>
       </section>
 
