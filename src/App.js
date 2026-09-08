@@ -14,11 +14,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 const skills = [
   ['Frontend', ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Bootstrap', 'Tailwind CSS'], Code2],
-  ['Backend', ['Node.js', 'Express.js', 'Java', 'Python'], Layers3],
+  ['Backend', ['Node.js', 'Java', 'Python'], Layers3],
   ['Database', ['MySQL', 'MongoDB', 'SQL'], Database],
   ['Cloud', ['AWS'], Award],
   ['Programming', ['Java', 'Python', 'JavaScript', 'C++'], Code2],
-  ['Developer Tools', ['Git', 'GitHub', 'VS Code', 'Postman'], BriefcaseBusiness]
+  ['Developer Tools', ['Git', 'GitHub', 'VS Code'], BriefcaseBusiness]
 ];
 
 const projects = [
@@ -89,7 +89,7 @@ function App() {
         <div className="pressure-wrap"><TextPressure text="VAIBHAV PATIL" className="hero-name" textColor="#f6fbff" minFontSize={32} width weight italic={false} /></div>
         <div className="hero-bottom">
           <div><p className="hero-role">FULL STACK <em>DEVELOPER</em></p><p className="hero-copy">I build scalable, responsive, and modern web applications while continuously exploring AI, machine learning, and cloud technologies.</p></div>
-          <div className="hero-actions"><button className="button primary" onClick={() => navigate('projects')}>View projects <ArrowDownRight /></button><a className="button ghost" href={resumeUrl} download="Vaibhav-Patil-Resume.pdf">Download résumé <Download /></a><button className="button ghost" onClick={() => navigate('contact')}>Let’s talk <ArrowUpRight /></button></div>
+          <div className="hero-actions"><button className="button primary" onClick={() => navigate('projects')}>View projects <ArrowDownRight /></button><a className="button ghost" href={resumeUrl} download="Vaibhav-Patil-Resume.pdf">Download Resume <Download /></a><button className="button ghost" onClick={() => navigate('contact')}>Let’s talk <ArrowUpRight /></button></div>
         </div>
         <div className="hero-meta"><span>React Developer</span><span>Java Developer</span><span>Data Engineer</span><span>Python Developer</span></div>
         <button className="scroll-cue" onClick={() => navigate('about')}>Scroll to explore <span>↓</span></button>
