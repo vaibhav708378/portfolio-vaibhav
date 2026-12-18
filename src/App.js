@@ -9,6 +9,7 @@ import Background from './components/Background';
 import TextPressure from './components/TextPressure';
 import ScrollFloat from './components/ScrollFloat';
 import './App.css';
+import './theme.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -86,7 +87,7 @@ function App() {
 
       <section id="home" className="hero section-shell">
         <div className="hero-topline"><span className="hero-eyebrow"><i /> Available for opportunities</span><span className="hero-location">Pune, India · 18.5204° N</span></div>
-        <div className="pressure-wrap"><TextPressure text="VAIBHAV PATIL" className="hero-name" textColor="#f6fbff" minFontSize={32} width weight italic={false} /></div>
+        <div className="pressure-wrap"><TextPressure text="VAIBHAV PATIL" className="hero-name" textColor="#FED7A5" minFontSize={32} width weight italic={false} /></div>
         <div className="hero-bottom">
           <div><p className="hero-role">FULL STACK <em>DEVELOPER</em></p><p className="hero-copy">I build scalable, responsive, and modern web applications while continuously exploring AI, machine learning, and cloud technologies.</p></div>
           <div className="hero-actions"><button className="button primary" onClick={() => navigate('projects')}>View projects <ArrowDownRight /></button><a className="button ghost" href={resumeUrl} download="Vaibhav-Patil-Resume.pdf">Download Resume <Download /></a><button className="button ghost" onClick={() => navigate('contact')}>Let’s talk <ArrowUpRight /></button></div>

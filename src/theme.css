@@ -1,0 +1,43 @@
+:root {
+  --ink: #20212B;
+  --paper: #73766A;
+  --cyan: #FED7A5;
+  --violet: #9E6752;
+  --muted: #73766A;
+  --line: rgba(45, 67, 84, 0.55);
+}
+
+body {
+  background: var(--ink);
+}
+
+.app {
+  background: linear-gradient(160deg, #20212B 0%, #2D4354 48%, #534145 100%);
+}
+
+.ambient-one {
+  background: #2D4354;
+}
+
+.ambient-two {
+  background: #9E6752;
+}
+
+.nav.scrolled {
+  background: rgba(32, 33, 43, 0.72);
+}
+
+.primary,
+.project-links a:hover,
+.socials a:hover {
+  color: #20212B;
+}
+
+.button:hover {
+  box-shadow: 0 0 30px rgba(254, 215, 165, 0.25);
+}
+
+.skill-card:hover,
+.cert-card:hover {
+  border-color: rgba(115, 118, 106, 0.8);
+}

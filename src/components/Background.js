@@ -14,9 +14,9 @@ const DotField = memo(({
   glowRadius = 160,
   sparkle = false,
   waveAmplitude = 0,
-  gradientFrom = 'rgba(168, 85, 247, 0.35)',
-  gradientTo = 'rgba(180, 151, 207, 0.25)',
-  glowColor = '#120F17',
+  gradientFrom = 'rgba(45, 67, 84, 0.35)',
+  gradientTo = 'rgba(158, 103, 82, 0.25)',
+  glowColor = '#534145',
   ...rest
 }) => {
   const canvasRef = useRef(null);
