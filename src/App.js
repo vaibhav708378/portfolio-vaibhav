@@ -5,6 +5,7 @@ import {
   ArrowDownRight, ArrowUpRight, Award, BriefcaseBusiness, Code2, Database,
   Download, Layers3, Mail, Menu, Send, X
 } from 'lucide-react';
+import emailjs from '@emailjs/browser';
 import Background from './components/Background';
 import TextPressure from './components/TextPressure';
 import ScrollFloat from './components/ScrollFloat';
@@ -46,6 +47,11 @@ const experiences = [
 ];
 
 function App() {
+
+  const formRef = useRef(null);
+  const [sending, setSending] = useState(false);
+  const [status, setStatus] = useState('');
+
   const [menuOpen, setMenuOpen] = useState(false);
   const [active, setActive] = useState('home');
   const appRef = useRef(null);
@@ -132,7 +138,78 @@ function App() {
       <section id="contact" className="contact section-shell">
         <div className="section-index">( 06 — START A CONVERSATION )</div>
         <ScrollFloat containerClassName="section-title contact-title reveal">CONTACT</ScrollFloat>
-        <div className="contact-grid reveal"><div><p className="display-copy">Have an idea? <em>Let’s make it real.</em></p><p>Whether it’s an internship, a project, or just a thoughtful conversation — my inbox is open.</p><div className="socials"><a href="https://github.com/vaibhav708378" target="_blank" rel="noreferrer" aria-label="GitHub"><Code2 /></a><a href="https://www.linkedin.com/in/vaibhav708378" target="_blank" rel="noreferrer" aria-label="LinkedIn"><BriefcaseBusiness /></a><a href="mailto:vp702060@gmail.com" aria-label="Email"><Mail /></a><a href="https://www.instagram.com/vaibhav7083_/" target="_blank" rel="noreferrer" aria-label="Instagram"><Send /></a></div></div><form onSubmit={(e) => e.preventDefault()}><label>Name<input placeholder="Your name" /></label><label>Email<input type="email" placeholder="you@example.com" /></label><label>Message<textarea placeholder="Tell me about your project..." rows="4" /></label><button className="button primary" type="submit">Send message <Send /></button></form></div>
+        <div className="contact-grid reveal"><div><p className="display-copy">Have an idea? <em>Let’s make it real.</em></p><p>Whether it’s an internship, a project, or just a thoughtful conversation — my inbox is open.</p><div className="socials"><a href="https://github.com/vaibhav708378" target="_blank" rel="noreferrer" aria-label="GitHub"><Code2 /></a><a href="https://www.linkedin.com/in/vaibhav708378" target="_blank" rel="noreferrer" aria-label="LinkedIn"><BriefcaseBusiness /></a><a href="mailto:vp702060@gmail.com" aria-label="Email"><Mail /></a><a href="https://www.instagram.com/vaibhav7083_/" target="_blank" rel="noreferrer" aria-label="Instagram"><Send /></a></div></div>
+        <form
+        ref={formRef}
+        onSubmit={async (e) => {
+          e.preventDefault();
+
+          setSending(true);
+          setStatus('');
+
+          try {
+            await emailjs.sendForm(
+              'YOUR_SERVICE_ID',
+              'YOUR_TEMPLATE_ID',
+              formRef.current,
+              {
+                publicKey: 'YOUR_PUBLIC_KEY',
+              }
+            );
+
+            setStatus('Message sent successfully!');
+            formRef.current.reset();
+
+          } catch (error) {
+            console.error('Email error:', error);
+            setStatus('Failed to send message. Please try again.');
+          } finally {
+            setSending(false);
+          }
+        }}
+      >
+        <label>
+          Name
+          <input
+            type="text"
+            name="from_name"
+            placeholder="Your name"
+            required
+          />
+        </label>
+
+        <label>
+          Email
+          <input
+            type="email"
+            name="from_email"
+            placeholder="you@example.com"
+            required
+          />
+        </label>
+
+        <label>
+          Message
+          <textarea
+            name="message"
+            placeholder="Tell me about your project..."
+            rows="4"
+            required
+          />
+        </label>
+
+        <button
+          className="button primary"
+          type="submit"
+          disabled={sending}
+        >
+          {sending ? 'Sending...' : 'Send message'}
+          <Send />
+        </button>
+
+        {status && <p role="status">{status}</p>}
+      </form>
+</div>
       </section>
       <footer className="footer section-shell"><span>© 2026 VAIBHAV PATIL</span><span>Designed & developed with React + GSAP</span><button onClick={() => navigate('home')}>Back to top ↑</button></footer>
     </main>
