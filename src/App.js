@@ -149,11 +149,11 @@ function App() {
 
           try {
             await emailjs.sendForm(
-              'YOUR_SERVICE_ID',
-              'YOUR_TEMPLATE_ID',
+              'Vaibhav@7083',
+              'template_6c10rim',
               formRef.current,
               {
-                publicKey: 'YOUR_PUBLIC_KEY',
+                publicKey: 'SjQ9v3f1yNebGIfzN',
               }
             );
 
