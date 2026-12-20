@@ -153,7 +153,7 @@ function App() {
               'template_6c10rim',
               formRef.current,
               {
-                publicKey: 'SjQ9v3f1yNebGIfzN',
+                publicKey: 'zKDRjEyZAO9mhkE_8',
               }
             );
 
