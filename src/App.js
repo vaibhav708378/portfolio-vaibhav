@@ -23,10 +23,10 @@ const skills = [
 ];
 
 const projects = [
-  ['01', 'Jarvis AI Assistant', 'Voice-controlled AI desktop assistant built using Python for automation, speech recognition, command execution, and AI-powered interactions.', ['Python', 'OpenAI', 'SpeechRecognition', 'Pyttsx3', 'SQLite'], 'cyan', 'https://github.com/vaibhav708378/Jarvis'],
+  ['01', 'VoiceShield AI', 'VoiceShield AI explores a layered approach to identifying suspicious audio and supporting safer voice interactions. It combines audio preprocessing, deepfake classification, risk analysis, backend services, and a web-based interface.', ['Python', 'PyTorch', '	FastAPI', 'React.js', 'MongoDB'], 'cyan', 'https://github.com/vaibhav708378/VoiceShield-AI'],
   ['02', 'Bank Management System', 'Java desktop application for customer account management with secure database connectivity and streamlined CRUD operations.', ['Java', 'Swing', 'MySQL', 'JDBC'], 'violet', 'https://github.com/vaibhav708378/Bank-Management-System'],
   ['03', 'Doom Wolfenstein', 'Classic Doom/Wolfenstein inspired game developed in Python using raycasting, sprite rendering, and collision detection.', ['Python', 'Pygame'], 'orange', 'https://github.com/vaibhav708378/Doom-Wolfenstein-'],
-  ['04', 'E-Commerce Data Analysis', 'Data analysis project uncovering sales insights, customer behavior, and business intelligence from real-world datasets.', ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'SQL'], 'lime', 'https://github.com/vaibhav708378/E-Commerce-Data-analysis']
+  ['04', 'Fraud Detection Analysis', 'A complete end-to-end Fraud Detection Analysis project using Python, SQL, and Machine Learning to identify fraudulent transactions. This project includes data preprocessing, exploratory data analysis (EDA), feature engineering, model training, anomaly detection, and performance evaluation.', ['Python', 'Pandas', 'NumPy', '	Scikit-learn', '	MySQL'], 'lime', 'https://github.com/vaibhav708378/Fraud-Detection-Analysis']
 ];
 
 const resumeUrl = `${process.env.PUBLIC_URL || ''}/Vaibhav_Resume.pdf`;
